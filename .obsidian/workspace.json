@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "0510de738e888195",
+        "id": "a8a17b404ae4da94",
         "type": "tabs",
         "children": [
           {
-            "id": "ebb0ea957e9697d3",
+            "id": "32512f36549786a8",
             "type": "leaf",
             "state": {
               "type": "empty",
@@ -167,6 +167,7 @@
   },
   "left-ribbon": {
     "hiddenItems": {
+      "obsidian-git:Open Git source control": false,
       "switcher:打开快速切换": false,
       "graph:查看关系图谱": false,
       "canvas:新建白板": false,
@@ -176,8 +177,9 @@
       "bases:新建数据库": false
     }
   },
-  "active": "ebb0ea957e9697d3",
+  "active": "32512f36549786a8",
   "lastOpenFiles": [
+    "未命名.md",
     "新建 文本文档.txt",
     "新建文件夹"
   ]
