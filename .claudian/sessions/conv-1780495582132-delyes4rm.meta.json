@@ -1,0 +1,24 @@
+{
+  "id": "conv-1780495582132-delyes4rm",
+  "providerId": "claude",
+  "title": "Test conversation start",
+  "titleGenerationStatus": "success",
+  "createdAt": 1780495582135,
+  "updatedAt": 1780495595564,
+  "lastResponseAt": 1780495595564,
+  "sessionId": "f405bf29-60ba-47d9-835e-998eae4ae60c",
+  "providerState": {
+    "providerSessionId": "f405bf29-60ba-47d9-835e-998eae4ae60c"
+  },
+  "currentNote": "2026-06-01.md",
+  "usage": {
+    "model": "haiku",
+    "inputTokens": 111,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 21248,
+    "contextWindow": 200000,
+    "contextTokens": 21359,
+    "percentage": 11,
+    "contextWindowIsAuthoritative": true
+  }
+}
