@@ -1,7 +1,7 @@
 {
   "userName": "",
-  "permissionMode": "yolo",
-  "model": "haiku",
+  "permissionMode": "normal",
+  "model": "gpt-6.1-sol",
   "thinkingBudget": "off",
   "effortLevel": "medium",
   "serviceTier": "default",
@@ -38,11 +38,13 @@
       "environmentHash": ""
     },
     "codex": {
-      "enabled": false,
+      "enabled": true,
       "safeMode": "workspace-write",
-      "cliPath": "",
-      "cliPathsByHost": {},
-      "customModels": "",
+      "cliPath": "C:\\Users\\Welcome\\AppData\\Local\\OpenAI\\Codex\\bin\\f544b3844e0f14e9\\codex.exe",
+      "cliPathsByHost": {
+        "device:8e1f4db7-61e2-45cf-9373-0189e39f5c58": "C:\\Users\\Welcome\\AppData\\Local\\OpenAI\\Codex\\bin\\f544b3844e0f14e9\\codex.exe"
+      },
+      "customModels": "gpt-6.1-sol",
       "reasoningSummary": "detailed",
       "environmentVariables": "",
       "environmentHash": "",
@@ -76,9 +78,10 @@
       "visibleModels": []
     }
   },
-  "settingsProvider": "claude",
+  "settingsProvider": "codex",
   "savedProviderModel": {
-    "claude": "haiku"
+    "claude": "haiku",
+    "codex": "gpt-6.1-sol"
   },
   "savedProviderEffort": {
     "claude": "medium"
@@ -86,7 +89,8 @@
   "savedProviderServiceTier": {},
   "savedProviderThinkingBudget": {},
   "savedProviderPermissionMode": {
-    "claude": "yolo"
+    "claude": "yolo",
+    "codex": "normal"
   },
   "lastCustomModel": "",
   "maxTabs": 3,
